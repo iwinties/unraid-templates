@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>
+    Maintainer of [Herald](https://github.com/iwinties/herald), an open-source (Apache-2.0), local-first TV notification, live camera overlay, floating dashboard, and Quick Controls receiver for Android TV, Google TV, Fire TV, LG webOS, and Samsung Tizen.
+
+    These Unraid templates package the official multi-arch standalone Docker installers for LG webOS 22+ and Samsung Tizen 4.0+ TVs.
+  </Profile>
+  <Icon>https://raw.githubusercontent.com/iwinties/unraid-templates/main/icon.png</Icon>
+  <WebPage>https://herald.tbrkr.co</WebPage>
+</CommunityApplications>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>Herald-Tizen-Installer</Name>
+  <Repository>ghcr.io/iwinties/herald-tizen-installer:latest</Repository>
+  <Registry>https://github.com/iwinties/herald/pkgs/container/herald-tizen-installer</Registry>
+  <Network>host</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/iwinties/herald/issues</Support>
+  <Project>https://herald.tbrkr.co/samsung-tizen-tv-notifications</Project>
+  <Overview>Install and update Herald on Samsung Tizen 4.0+ TVs over SDB (TCP 26101), manage Samsung developer signing certificates, and check for TV updates daily. Uses host networking for SSDP/mDNS LAN discovery and SDB connections. Security notice: standalone mode strictly binds to loopback (127.0.0.1:8799, plus OAuth callback on 127.0.0.1:4794) and refuses non-loopback peers so local Samsung signing certificates are never exposed unauthenticated on your LAN. To open the web setup wizard from another computer, forward ports 8799 and 4794 over SSH (ssh -L 8799:127.0.0.1:8799 -L 4794:127.0.0.1:4794 root@your-unraid-ip) and open http://127.0.0.1:8799.</Overview>
+  <Category>HomeAutomation: Tools:</Category>
+  <Icon>https://raw.githubusercontent.com/iwinties/herald/main/herald_tizen_installer/icon.png</Icon>
+  <ReadMe>https://raw.githubusercontent.com/iwinties/herald/main/tizen/installer/README.md</ReadMe>
+  <License>Apache-2.0</License>
+  <ExtraSearchTerms>samsung tizen tv home assistant notifications overlay sdb herald</ExtraSearchTerms>
+  <Config Name="Data Directory" Target="/data" Default="/mnt/user/appdata/herald-tizen-installer" Mode="rw" Description="Persistent directory for Samsung developer signing certificates, SDB key, and automatic update state." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/herald-tizen-installer</Config>
+  <Config Name="HERALD_TIZEN_DATA_DIR" Target="HERALD_TIZEN_DATA_DIR" Default="/data" Mode="" Description="Internal container path for persistent installer state." Type="Variable" Display="advanced" Required="true" Mask="false">/data</Config>
+</Container>

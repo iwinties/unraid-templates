@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>Herald-webOS-Installer</Name>
+  <Repository>ghcr.io/iwinties/herald-webos-installer:latest</Repository>
+  <Registry>https://github.com/iwinties/herald/pkgs/container/herald-webos-installer</Registry>
+  <Network>host</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/iwinties/herald/issues</Support>
+  <Project>https://herald.tbrkr.co/lg-webos-tv-notifications</Project>
+  <Overview>Install and update Herald on LG webOS TV 22+ sets over SSH (Developer Mode or rooted Homebrew Channel), automatically renew LG Developer Mode's 999-hour countdown every 24 hours, and check for TV updates daily. Uses host networking for SSDP/mDNS LAN discovery of LG TVs. Security notice: standalone mode strictly binds to loopback (127.0.0.1:8798) and refuses non-loopback peers so stored TV SSH keys and DevMode tokens are never exposed unauthenticated on your LAN. To open the web setup wizard from another computer, forward port 8798 over SSH (ssh -L 8798:127.0.0.1:8798 root@your-unraid-ip) and open http://127.0.0.1:8798.</Overview>
+  <Category>HomeAutomation: Tools:</Category>
+  <Icon>https://raw.githubusercontent.com/iwinties/herald/main/herald_webos_installer/icon.png</Icon>
+  <ReadMe>https://raw.githubusercontent.com/iwinties/herald/main/webos/installer/README.md</ReadMe>
+  <License>Apache-2.0</License>
+  <ExtraSearchTerms>lg webos tv home assistant notifications overlay devmode herald</ExtraSearchTerms>
+  <Config Name="Data Directory" Target="/data" Default="/mnt/user/appdata/herald-webos-installer" Mode="rw" Description="Persistent directory for encrypted LG TV SSH keys, DevMode session tokens, and automatic update state." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/herald-webos-installer</Config>
+  <Config Name="HERALD_WEBOS_DATA_DIR" Target="HERALD_WEBOS_DATA_DIR" Default="/data" Mode="" Description="Internal container path for persistent installer state." Type="Variable" Display="advanced" Required="true" Mask="false">/data</Config>
+</Container>
