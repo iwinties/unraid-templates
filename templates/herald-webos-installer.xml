@@ -14,6 +14,6 @@
   <ReadMe>https://raw.githubusercontent.com/iwinties/herald/main/webos/installer/README.md</ReadMe>
   <License>Apache-2.0</License>
   <ExtraSearchTerms>lg webos tv home assistant notifications overlay devmode herald</ExtraSearchTerms>
-  <Config Name="Data Directory" Target="/data" Default="/mnt/user/appdata/herald-webos-installer" Mode="rw" Description="Persistent directory for encrypted LG TV SSH keys, DevMode session tokens, and automatic update state." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/herald-webos-installer</Config>
+  <Config Name="Data Directory" Target="/data" Default="/mnt/user/appdata/herald-webos-installer" Mode="rw" Description="Persistent directory for LG TV SSH keys, DevMode session tokens, and automatic update state. Keep it private." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/herald-webos-installer</Config>
   <Config Name="HERALD_WEBOS_DATA_DIR" Target="HERALD_WEBOS_DATA_DIR" Default="/data" Mode="" Description="Internal container path for persistent installer state." Type="Variable" Display="advanced" Required="true" Mask="false">/data</Config>
 </Container>
